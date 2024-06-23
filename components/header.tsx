@@ -3,10 +3,7 @@ import Link from 'next/link'
 
 import { auth } from '@/auth'
 import { Button } from '@/components/ui/button'
-import {
-  IconNextChat,
-  IconSeparator,
-} from '@/components/ui/icons'
+import { IconSailboat, IconSeparator } from '@/components/ui/icons'
 import { UserMenu } from '@/components/user-menu'
 import { SidebarMobile } from './sidebar-mobile'
 import { SidebarToggle } from './sidebar-toggle'
@@ -26,8 +23,10 @@ async function UserOrLogin() {
         </>
       ) : (
         <Link href="/new" rel="nofollow">
-          <IconNextChat className="size-6 mr-2 dark:hidden" inverted />
-          <IconNextChat className="hidden size-6 mr-2 dark:block" />
+          <div
+            className="flex size-[24px] items-center justify-center rounded-md bg-primary mr-1">
+            <IconSailboat/>
+          </div>
         </Link>
       )}
       <div className="flex items-center">

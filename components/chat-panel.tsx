@@ -35,24 +35,24 @@ export function ChatPanel({
 
   const exampleMessages = [
     {
-      heading: 'What are the',
-      subheading: 'trending memecoins today?',
-      message: `What are the trending memecoins today?`
+      heading: 'How to trim sails',
+      subheading: 'while sailing upwind?',
+      message: 'How to trim sails while sailing upwind?'
     },
     {
-      heading: 'What is the price of',
-      subheading: '$DOGE right now?',
-      message: 'What is the price of $DOGE right now?'
+      heading: 'The yacht is heeling too much.',
+      subheading: 'How do I reduce the power in the sails?',
+      message: 'The yacht is heeling too much. How do I reduce the power in the sails??'
     },
     {
-      heading: 'I would like to buy',
-      subheading: '42 $DOGE',
-      message: `I would like to buy 42 $DOGE`
+      heading: 'How do I tack better?',
+      subheading: 'My boat slows down too much.',
+      message: `How do I tack better? My boat slows down too much when tacking.`
     },
     {
-      heading: 'What are some',
-      subheading: `recent events about $DOGE?`,
-      message: `What are some recent events about $DOGE?`
+      heading: 'I am seasick',
+      subheading: `what should I do?`,
+      message: `I am seasick, what should I do?`
     }
   ]
 
